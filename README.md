@@ -3,7 +3,7 @@
 <h3> 
 
 - ☝️ I'm speacialized in **Data Science & AI**.
-- 📖 I'm studying for a Bachelor&apos;s degree at **HUST**.
+- 📖 I'm studying for a Master&apos;s degree at **HUST**.
 - 📫 Reach me at hoangthanhdat.thd@gmail.com
 
 </h3>
